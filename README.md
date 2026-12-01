@@ -4,5 +4,5 @@ Welcome! This repository documents my personal learning log toward becoming a Fu
 
 ##  Current Status
 
-- **Completed:** HTML5 Fundamentals , CSS3 (Styling, Layouts & Responsive Design)
-- **Now Learning:** HTML + CSS Projects
+- **Completed:** HTML5 Fundamentals , CSS3 (Styling, Layouts & Responsive Design) , Applying HTML + CSS Projects
+- **Now Learning:** JavaScript
