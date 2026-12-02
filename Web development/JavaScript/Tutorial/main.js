@@ -65,6 +65,96 @@ Hashem")
 
 // 16 - Template Literals Template Strings
 
+// let a = "We Love";
+// let b = "JavaScript";
+// let c = "And";
+// let d = "Programming";
+
+// // console.log(a + " " + b + " " + c + " " + d);
+
+// // console.log(a = "\"\" " + b +
+// //     "\n" + c + " " + d);
+
+// // console.log(`${a}
+// // ${b}
+// // ${c}
+// // ${d} `)
+
+// let title = "Elzero";
+// let desc = "Elzero Web School";
+
+
+// let markup = `
+// <div class ="card"> 
+// <div class="child">
+// <h2> ${title} </h2>
+// <p> ${desc} <p>
+
+//  </div>
+// </div>
+
+// `;
+// document.write(markup)
+
+
+// 17 - Variable And Concatenation Challenge
+
+// let my_title = "Elzero" , my_desc = "Elzero web school" , my_date = "25/10";
+
+// let my_markup = `
+
+// <div class = "grand">
+// <h3>Hello ${my_title}</h3>
+// <p>${my_desc}<p>
+// <span>${my_date}</span>
+// </div>
+
+
+
+// `
+
+// document.write(my_markup.repeat(4));
+
+
+// 18 - Arithmetic Operators
+
+
+// 20 - Type Coercion 
+
+
+// 21 - Assignment Operators
+
+// 22 - Operators Challenges
+
+let a = 10; // 12
+let b = "20"; // 22
+let c = 80; // 81
+
+console.log(++a + +b++ + c++ - +a++)  // 11 + 20 + 80 - 11 = 100
+
+console.log(++a + -b + +c++ - -a++ + +a); // 13 - 21 + 81 + 13 + 14 == 100
+
+console.log(--c + +b + --a * +b++ - +b * a + --a - +true); // 81 + 21 + 13 * 21 - 22 * 13 + 12 - 1
+
+
+let d = "-100";
+let e = "20"
+let f = 30;
+let g = true;
+
+
+console.log(+e * -d) // 2000
+
+console.log(-d + f + +e *2 + g*3)
+
+
+
+
+
+
+
+
+
 
 
 
