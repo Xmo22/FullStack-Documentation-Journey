@@ -28,6 +28,50 @@ hello.innerHTML = "I love JS";
 
 */
 
+// 13- var let const compare
+
+/*
+console.log(a);
+var a = 1;
+var a = 2;
+
+// same as const
+let b = 3;
+let b = 5;
+
+*/
+
+
+// 14 - String Syntax And Character Escape Sequences
+/*
+console.log("Mohamed Emad Hash");
+console.log("Mohamed Emad 'Hash'");
+console.log("Mohamed Emad \"Hash\"");
+console.log("Mohamed \nEmad \nHash");
+console.log("Mohamed \
+Emad \
+Hashem")
+
+*/
+
+//  15 - Concatenation
+
+// let a = "we love";
+// let b = "javaScript";
+// // let c =" "
+
+// document.write(a + " " +b);
+
+
+// 16 - Template Literals Template Strings
+
+
+
+
+
+
+
+
 
 
 
