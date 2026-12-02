@@ -15,7 +15,6 @@ console.log(typeof null);
 */
 
 // 11- Varaibles introduction
- 
 
 /*
 
@@ -41,7 +40,6 @@ let b = 5;
 
 */
 
-
 // 14 - String Syntax And Character Escape Sequences
 /*
 console.log("Mohamed Emad Hash");
@@ -61,7 +59,6 @@ Hashem")
 // // let c =" "
 
 // document.write(a + " " +b);
-
 
 // 16 - Template Literals Template Strings
 
@@ -83,9 +80,8 @@ Hashem")
 // let title = "Elzero";
 // let desc = "Elzero Web School";
 
-
 // let markup = `
-// <div class ="card"> 
+// <div class ="card">
 // <div class="child">
 // <h2> ${title} </h2>
 // <p> ${desc} <p>
@@ -95,7 +91,6 @@ Hashem")
 
 // `;
 // document.write(markup)
-
 
 // 17 - Variable And Concatenation Challenge
 
@@ -109,18 +104,13 @@ Hashem")
 // <span>${my_date}</span>
 // </div>
 
-
-
 // `
 
 // document.write(my_markup.repeat(4));
 
-
 // 18 - Arithmetic Operators
 
-
 // 20 - Type Coercion || Casting
-
 
 // 21 - Assignment Operators
 
@@ -130,50 +120,17 @@ let a = 10; // 12
 let b = "20"; // 22
 let c = 80; // 81
 
-console.log(++a + +b++ + c++ - +a++)  // 11 + 20 + 80 - 11 = 100
+console.log(++a + +b++ + c++ - +a++); // 11 + 20 + 80 - 11 = 100
 
 console.log(++a + -b + +c++ - -a++ + +a); // 13 - 21 + 81 + 13 + 14 == 100
 
 console.log(--c + +b + --a * +b++ - +b * a + --a - +true); // 81 + 21 + 13 * 21 - 22 * 13 + 12 - 1
 
-
 let d = "-100";
-let e = "20"
+let e = "20";
 let f = 30;
 let g = true;
 
+console.log(+e * -d); // 2000
 
-console.log(+e * -d) // 2000
-
-console.log(-d + f + +e *2 + g*3)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+console.log(-d + f + +e * 2 + g * 3);
