@@ -114,23 +114,72 @@ Hashem")
 
 // 21 - Assignment Operators
 
+
 // 22 - Operators Challenges
 
-let a = 10; // 12
-let b = "20"; // 22
-let c = 80; // 81
+// let a = 10; // 12
+// let b = "20"; // 22
+// let c = 80; // 81
 
-console.log(++a + +b++ + c++ - +a++); // 11 + 20 + 80 - 11 = 100
+// console.log(++a + +b++ + c++ - +a++); // 11 + 20 + 80 - 11 = 100
 
-console.log(++a + -b + +c++ - -a++ + +a); // 13 - 21 + 81 + 13 + 14 == 100
+// console.log(++a + -b + +c++ - -a++ + +a); // 13 - 21 + 81 + 13 + 14 == 100
 
-console.log(--c + +b + --a * +b++ - +b * a + --a - +true); // 81 + 21 + 13 * 21 - 22 * 13 + 12 - 1
+// console.log(--c + +b + --a * +b++ - +b * a + --a - +true); // 81 + 21 + 13 * 21 - 22 * 13 + 12 - 1
 
-let d = "-100";
-let e = "20";
-let f = 30;
-let g = true;
+// let d = "-100";
+// let e = "20";
+// let f = 30;
+// let g = true;
 
-console.log(+e * -d); // 2000
+// console.log(+e * -d); // 2000
 
-console.log(-d + f + +e * 2 + g * 3);
+// console.log(-d + f + +e * 2 + g * 3);
+
+
+// 23 - Number
+
+// let big = Number.MAX_SAFE_INTEGER ;
+// console.log(big + 1 === big + 2);
+
+// let bi = BigInt(Number.MAX_SAFE_INTEGER) + 2n;
+// console.log(bi + 1n === bi + 2n); 
+
+
+// 24 - Number Methods
+
+console.log(Number.isNaN(100))
+
+// 25 - Math Object
+
+// console.log(Math.round(99.7));
+// console.log(Math.random());
+// console.log(Math.trunc(89.9));
+ 
+
+// 26 - Number Challenge
+
+// let a = 1_00;
+// let b = 2_00.5;
+// let c = 1e2;
+// let d = 2.4;
+
+// console.log(a,b,c,d);
+
+// console.log(Math.trunc(Math.min(a,b,c,d)));
+
+// console.log(Math.pow(a,Math.trunc(d)));
+
+// console.log(Math.trunc(d));
+// console.log(Math.floor(d));
+// console.log(Math.round(d));
+// console.log(parseInt(d));
+
+// console.log((Math.trunc(b) / Math.ceil(d)).toFixed(2));
+// console.log(Math.ceil((Math.trunc(b) / Math.ceil(d))));
+
+
+
+
+
+
