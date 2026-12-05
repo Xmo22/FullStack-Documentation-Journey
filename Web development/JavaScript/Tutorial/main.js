@@ -189,19 +189,19 @@ Hashem")
 
  // 30 - String Challenge
     
- let a = "Mohamed Emad Mohamed";
+//  let a = "Mohamed Emad Mohamed";
 
- console.log(a.slice(2,3).toUpperCase() + a.slice(3,6));
-
-
- console.log(a.slice(-4,-3).toUpperCase().repeat(8));
+//  console.log(a.slice(2,3).toUpperCase() + a.slice(3,6));
 
 
-console.log(a.slice(0 , 6))
+//  console.log(a.slice(-4,-3).toUpperCase().repeat(8));
 
-console.log(a.substr(0,6).toLowerCase() +` `+  a.substr(11,16).toLowerCase())
 
-console.log(a.slice(0,1).toLowerCase() + a.slice(1,a.length-1).toUpperCase() + a.slice(-1).toLowerCase())
+// console.log(a.slice(0 , 6))
+
+// console.log(a.substr(0,6).toLowerCase() +` `+  a.substr(11,16).toLowerCase())
+
+// console.log(a.slice(0,1).toLowerCase() + a.slice(1,a.length-1).toUpperCase() + a.slice(-1).toLowerCase())
 
 
 
