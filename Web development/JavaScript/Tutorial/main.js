@@ -204,8 +204,24 @@ Hashem")
 // console.log(a.slice(0,1).toLowerCase() + a.slice(1,a.length-1).toUpperCase() + a.slice(-1).toLowerCase())
 
 
+// 37 - If Condition Challenge
+
+// let a = 10;
+// a < 10 ? console.log(10) : a >= 10 && a <= 40 ? console.log("10 to 40") : a > 40 ? console.log("> 40") : console.log("Unknown");
 
 
+// let st = "Elzero web school";
+
+// // if(typeof(st)=== typeof"34"){
+// //     console.log("Good")
+// // }
+
+// // if(!(typeof(st) !== typeof("string"))){
+// //     console.log("Good")
+// // }
 
 
+// if(st.substr(0,6).repeat(2)==="ElzeroElzero"){
+//     console.log("Good")   
+// }
 
