@@ -148,7 +148,7 @@ Hashem")
 
 // 24 - Number Methods
 
-console.log(Number.isNaN(100))
+// console.log(Number.isNaN(100))
 
 // 25 - Math Object
 
@@ -177,6 +177,32 @@ console.log(Number.isNaN(100))
 
 // console.log((Math.trunc(b) / Math.ceil(d)).toFixed(2));
 // console.log(Math.ceil((Math.trunc(b) / Math.ceil(d))));
+
+// 27 - String Methods
+
+//  let user = "Ahmed";
+
+//  console.log(user.charAt());
+//  console.log(user.charAt(5));
+//  console.log(user.length);
+//  console.log(user[5]);
+
+ // 30 - String Challenge
+    
+ let a = "Mohamed Emad Mohamed";
+
+ console.log(a.slice(2,3).toUpperCase() + a.slice(3,6));
+
+
+ console.log(a.slice(-4,-3).toUpperCase().repeat(8));
+
+
+console.log(a.slice(0 , 6))
+
+console.log(a.substr(0,6).toLowerCase() +` `+  a.substr(11,16).toLowerCase())
+
+console.log(a.slice(0,1).toLowerCase() + a.slice(1,a.length-1).toUpperCase() + a.slice(-1).toLowerCase())
+
 
 
 
