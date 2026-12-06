@@ -237,75 +237,94 @@ Hashem")
 // 39 - Switch and if challenge
 
 
-let job = "Designer";
-let salary = 0;
+// let job = "Designer";
+// let salary = 0;
 
-switch(job){
-    case "Manager":
-        salary = 8000;
-        console.log(`${salary}`);
-        break;
+// switch(job){
+//     case "Manager":
+//         salary = 8000;
+//         console.log(`${salary}`);
+//         break;
 
-    case "IT":
-    case "Support":
-        salary = 6000;
-        console.log(`${salary}`);
-        break;
+//     case "IT":
+//     case "Support":
+//         salary = 6000;
+//         console.log(`${salary}`);
+//         break;
 
-    case "Developer":
-    case "Designer":
-        salary = 7000;
-        console.log(`${salary}`);
-        break;
+//     case "Developer":
+//     case "Designer":
+//         salary = 7000;
+//         console.log(`${salary}`);
+//         break;
 
-    default:
-        salary = 4000;
-        console.log(`${salary}`);   
-
-
-}
-
-let holidays = 3;
-let money = 0;
-
-if(holidays === 0){
-    money = 5000;
-    console.log(`My Money is ${money}`);
-}
-
-else if(holidays === 1 || holidays === 2){
-    money = 3000;
-    console.log(`My Money is ${money}`);
-}
-
-else if(holidays === 3){
-    money = 2000;
-    console.log(`My Money is ${money}`);
-}
-
-else if(holidays === 4){
-    money = 1000;
-    console.log(`My Money is ${money}`);
-}
-
-else if(holidays === 5){
-    money = 0;
-    console.log(`My Money is ${money}`);
-}
-
-else{
-    money = 0;
-    console.log(`My Money is ${money}`);
-}
+//     default:
+//         salary = 4000;
+//         console.log(`${salary}`);   
 
 
+// }
+
+// let holidays = 3;
+// let money = 0;
+
+// if(holidays === 0){
+//     money = 5000;
+//     console.log(`My Money is ${money}`);
+// }
+
+// else if(holidays === 1 || holidays === 2){
+//     money = 3000;
+//     console.log(`My Money is ${money}`);
+// }
+
+// else if(holidays === 3){
+//     money = 2000;
+//     console.log(`My Money is ${money}`);
+// }
+
+// else if(holidays === 4){
+//     money = 1000;
+//     console.log(`My Money is ${money}`);
+// }
+
+// else if(holidays === 5){
+//     money = 0;
+//     console.log(`My Money is ${money}`);
+// }
+
+// else{
+//     money = 0;
+//     console.log(`My Money is ${money}`);
+// }
 
 
+// 40 - Array Big Introduction
 
 
+// let arr = ["Mohamed" , "Emad" , "Hashem"];
+// console.log(arr.length)
+
+// arr[arr.length -1] = "Bakr";
+// arr[arr.length] = "Ateya";
+// console.log(arr.length)
+// console.log(arr)
+
+// 42 - Add And Remove From Array
 
 
+// 46 - Joining Arrays
 
 
+// let myFriends = ["Ahmed", "Sayed", "Ali", "Osama", "Gamal", "Ameer"];
+// let myNewFriends = ["Samar", "Sameh"];
+// let schoolFriends = ["Haytham", "Shady"];
 
+// let allFriends = myFriends.concat(myNewFriends, schoolFriends, "Gameel", ["Ahmed", "Hashem"]);
+
+
+// console.log(allFriends);
+
+
+// 47 - Array challenge
 
