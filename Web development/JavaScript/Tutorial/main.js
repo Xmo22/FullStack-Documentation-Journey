@@ -326,5 +326,140 @@ Hashem")
 // console.log(allFriends);
 
 
+// 40- Array Big Introduction
+// let myFriends = ["Ahmed", "Mohamed", "Sayed", ["Marwan", "Ali"]];
+// console.log(`${myFriends[1][6]}`);
+// console.log(`Hello ${myFriends[3][1]}`);
+// console.log(`${myFriends[3][1][2]}`);
+
+// console.log(myFriends);
+// myFriends[1] = "Gamal";
+// console.log(myFriends);
+// myFriends[3] = ["Sameh", "Ameer"];
+// console.log(myFriends);
+// console.log(Array.isArray(myFriends));
+
+// // 41- Using length with array
+// let myfriends = ["Ahmed", "Mohamed", "Sayed", "Alaa"];
+
+// myfriends.length = 2;
+
+// console.log(myfriends);
+
+// 42-Add and remove frome array\
+// let myFriends = ["Ahmed", "Mohamed", "Sayed", "Alaa"];
+// console.log(myFriends);
+// myFriends.unshift("Osama", "Nabil");
+
+// console.log(myFriends);
+
+// myFriends.push("Samah", "Eman");
+
+// console.log(myFriends);
+
+// let first = myFriends.shift();
+
+// console.log(myFriends);
+
+// console.log(`First Name Is ${first}`);
+
+// let last = myFriends.pop();
+
+// console.log(myFriends);
+
+// console.log(`Last Name Is ${last}`);
+
+
+// 43- Searching array
+// let myFriends = ["Ahmed", "Mohamed", "Sayed", "Alaa", "Ahmed"];
+
+// console.log(myFriends);
+// console.log(myFriends.indexOf("Ahmed"));
+// console.log(myFriends.indexOf("Ahmed", 2));
+
+// console.log(myFriends.lastIndexOf("Ahmed"));
+// console.log(myFriends.lastIndexOf("Ahmed", -2));
+
+// console.log(myFriends.includes("Ahmed"));
+// console.log(myFriends.includes("Ahmed", 2));
+
+
+// if (myFriends.lastIndexOf("Osama") === -1) { // not exist 
+//     console.log("Not Found");
+// }
+
+// 44- sorting array
+
+// let myFriends = [10, "Sayed", "Mohamed", "90", 9000, 100, 20, "10", -20, -10];
+
+// console.log(myFriends);
+// console.log(myFriends.sort());
+// console.log(myFriends.sort().reverse());
+
+
+// 45- slicing array , 46 joining arrays
+
+// let myFriends = ["Ahmed", "Sayed", "Ali", "Osama", "Gamal", "Ameer"];
+// console.log(myFriends);
+// console.log(myFriends.slice());
+// console.log(myFriends.slice(1));
+// console.log(myFriends.slice(1, 3));
+// console.log(myFriends.slice(-3));
+// console.log(myFriends.slice(1, -2));
+// console.log(myFriends.slice(-4, -2));
+
+// console.log(myFriends);
+// myFriends.splice(1, 2, "Sameer", "Samara");
+
+// console.log(myFriends);
+
+// let myNewFriends = ["Samar", "Sameh"];
+// let schoolFriends = ["Haytham", "Shady"];
+
+// let allFriends = myFriends.concat(myNewFriends, schoolFriends, "Gameel", [1, 2]);
+// console.log(allFriends);
+
+// console.log(allFriends.join());
+// console.log(allFriends.join(" "));
+// console.log(allFriends.join(" @ "));
+// console.log(allFriends.join(" || ").toUpperCase());
+
 // 47 - Array challenge
+let zero = 0; 
+
+let counter = 3; 
+
+
+
+let my = ["Ahmed", "Mazero", "Elham", "Osama", "Gamal", "Ameer"];
+// reverse = my.reverse();
+// my.shift();
+// my.shift();
+
+// console.log(my)
+
+// console.log(my.slice(++zero,counter).reverse());
+
+// let el = my[--counter].slice(zero,counter);
+// console.log(el);
+
+// let zeropart = my[++zero].slice(counter);
+// console.log(zeropart) 
+
+// console.log(el + zeropart);
+
+let a = my[++zero].slice(++counter , ++counter); // r
+let b = my[zero].slice(counter).toUpperCase()
+console.log(a+b);
+
+
+
+
+
+
+
+
+
+
+
 
