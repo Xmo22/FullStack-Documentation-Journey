@@ -425,32 +425,34 @@ Hashem")
 // console.log(allFriends.join(" || ").toUpperCase());
 
 // 47 - Array challenge
-let zero = 0; 
+// let zero = 0; 
 
-let counter = 3; 
+// let counter = 3; 
 
 
 
-let my = ["Ahmed", "Mazero", "Elham", "Osama", "Gamal", "Ameer"];
-// reverse = my.reverse();
-// my.shift();
-// my.shift();
+// let my = ["Ahmed", "Mazero", "Elham", "Osama", "Gamal", "Ameer"];
+// // reverse = my.reverse();
+// // my.shift();
+// // my.shift();
 
-// console.log(my)
+// // console.log(my)
 
-// console.log(my.slice(++zero,counter).reverse());
+// // console.log(my.slice(++zero,counter).reverse());
 
-// let el = my[--counter].slice(zero,counter);
-// console.log(el);
+// // let el = my[--counter].slice(zero,counter);
+// // console.log(el);
 
-// let zeropart = my[++zero].slice(counter);
-// console.log(zeropart) 
+// // let zeropart = my[++zero].slice(counter);
+// // console.log(zeropart) 
 
-// console.log(el + zeropart);
+// // console.log(el + zeropart);
 
-let a = my[++zero].slice(++counter , ++counter); // r
-let b = my[zero].slice(counter).toUpperCase()
-console.log(a+b);
+// let a = my[++zero].slice(++counter , ++counter); // r
+// let b = my[zero].slice(counter).toUpperCase()
+// console.log(a+b);
+
+// 48 - Loop - For And Concept Of Loop
 
 
 
