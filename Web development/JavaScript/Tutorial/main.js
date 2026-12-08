@@ -455,13 +455,93 @@ Hashem")
 // 48 - Loop - For And Concept Of Loop
 
 
+// 49 - Looping On Sequences
+
+//  50 - Nested loops and trainings
+
+
+// let products = ["Keyboard" , "Mouse" , "Pen" , "Pad" , "Monitor"];
+
+// let colors = ["red" , "green" , "Blue"];
+
+// let models = [2020,2021]
+// let num =1
+
+
+// for(let i = 0; i < products.length; i++){
+//     console.log(`${num++}- ${products[i]}`);
+
+//     console.log("Colors: ");
+//     for(let j = 0; j < colors.length; j++){
+
+//         console.log(`- ${colors[j]}`);
+
+//     }
+//     console.log("Models: ");
+
+//     for(let k = 0; k < models.length; k++){
+
+//         console.log(`- ${models[k]}`);
+
+//     }
+//     console.log("====================");
+// }
 
 
 
+// 53 -  Practice - Add Products To Page
 
 
+// let products = ["Keyboard" , "Mouse" , "Pen" , "Pad" , "Monitor"];
+// let colors = ["red" , "green" , "Blue"];
+
+// let showcount = 4;
+
+// document.write(`<h1> Show ${showcount} products </h1>`);
+
+// for(let i = 0 ; i < showcount ; i++){
+//     document.write(`<div>`);
+//     document.write(`<h3> [${i+1}] ${products[i]} </h3>`);
+//     for(let j =0; j < colors.length; j++){
+//         document.write(`<p> ${colors[j]} </p>`)
+//     }
+
+    
+//     document.write(`<p> ${colors.join(" || ")} </p>`)
+//     document.write("=================")
+//     document.write(`</div>`);
+
+// } 
 
 
+let admins = ["Ahmed" , "Osama" , "Sayed"]
+let emp = ["Amgad" , "Amir" , "Amany" , "Omar" , "Othman" ,"Samah" , "Samia" , "Afaf"]
+let admins_num = admins.length;
+let team_count = 1;
 
 
+document.write(`<h1> We have ${admins_num} Admins </h1>`)
+
+document.write(`<hr>`)
+
+for(let i = 0 ; i <admins.length; i++){
+    let emp_count = 1;
+    document.write(`<div>`)
+    document.write(`<h2>The Admin for Team ${team_count} is ${admins[i]}</h2> `)
+    document.write(`<h3>Team Members:</h3>`)
+    team_count++;
+
+ 
+    for(let j = 0 ; j < emp.length; j++){
+        if(admins[i].charAt(0) === emp[j].charAt(0)){
+            document.write(`<p> ${emp_count}- ${emp[j]} <p> `);
+            emp_count++;
+        }
+    }
+    document.write(`</div>`)
+
+    document.write(`<hr>`)
+
+
+}
 
