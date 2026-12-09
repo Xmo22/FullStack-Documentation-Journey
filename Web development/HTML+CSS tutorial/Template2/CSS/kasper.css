@@ -397,12 +397,13 @@ padding-bottom: var(--main-padding);
 .design{
   padding-top: var(--main-padding);
   padding-bottom: var(--main-padding);
-  height: 800px;
+  height: 600px;
   position: relative;
-  background-image: url(../Img/shuffle-02.jpg);
+  background-image: url(../Img/landing.jpg);
   background-size: cover;
   display: flex;
   align-items: center;
+  overflow: hidden;
 
 }
 .design::before{
@@ -412,6 +413,145 @@ padding-bottom: var(--main-padding);
   width: 100%;
   height: 100%;
   background-color: rgb(0 0 0 / 50%);
+} 
+
+.design .image , 
+.design .text
+{
+position: relative;
+z-index: 2;
+flex: 1;
+}
+
+.design .image{
+  text-align: center;
+
+}
+
+@media(max-width:767px){
+  .design .image{
+    display: none;
+  }
+}
+
+.design .image img{
+  position: relative;
+  bottom: -160px;
+ 
+}
+
+.design .text{
+  color: white;
+  padding: 50px;
+  background-color: var(--transparent-color);
+}
+
+.design .text h2{
+font-weight: normal;
+text-transform: uppercase;
+margin-bottom: 40px;
+}
+
+.design .text ul li{
+  padding: 15px 0;
+
+}
+
+.design .text ul li::before{
+font-family: "Font Awesome 5 Free";
+content: "\f390";
+font-weight: 900;
+margin-right: 10px;
+
+}
+
+
+/* End Design */
+
+/* Start Portfolio */
+.portfolio{
+  padding-top: var(--main-padding);
+  padding-bottom: var(--main-padding);
+}
+
+.portfolio .shuffle{
+  display: flex;
+  justify-content: center;
+}
+
+.portfolio .shuffle li{
+  padding: 10px;
+}
+.portfolio .shuffle li.active{
+  background-color: var(--main-color);
+  color: white;
+}
+
+.portfolio .images-container{
+display: flex;
+flex-wrap: wrap;
+
+}
+
+.portfolio .images-container .box{
+position: relative;
+overflow: hidden;
+}
+@media(min-width:768px){
+  .portfolio .images-container .box{
+    flex-basis: 50%;
+  }
+}
+
+@media(min-width:1199px){
+  .portfolio .images-container .box{
+    flex-basis: 25%;
+  }
+}
+
+.portfolio .images-container .box .caption{
+position: absolute;
+left: 0;
+padding: 20px;
+background-color: white;
+width: 100%;
+transition: 0.3s;
+bottom: -100%;
+}
+
+.portfolio .images-container .box:hover .caption{
+bottom: 0;
+}
+
+.portfolio .images-container .box img{
+max-width: 100%;
+margin-top: 60px;
+
+transition: 0.3s;
+}
+.portfolio .images-container .box:hover img{
+  transform: rotate(3deg) scale(1.1);
+}
+
+.portfolio .images-container .box .caption h4{
+   font-weight: 700;
+   margin-bottom: 10px;
+}
+
+.portfolio .images-container .box .caption p{
+   color: var(--main-color);
+}
+.portfolio .more{
+  background-color: var(--main-color);
+  color: white;
+  padding: 15px 20px; 
+  display: block;
+  width: fit-content;
+  text-decoration: none;
+  margin: 30px auto;
+  text-transform: uppercase;
+
+
 }
 
 
@@ -421,4 +561,5 @@ padding-bottom: var(--main-padding);
 
 
 
-/* End Design */
+
+/* End Portfolio */
