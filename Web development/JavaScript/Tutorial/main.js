@@ -514,34 +514,99 @@ Hashem")
 // } 
 
 
-let admins = ["Ahmed" , "Osama" , "Sayed"]
-let emp = ["Amgad" , "Amir" , "Amany" , "Omar" , "Othman" ,"Samah" , "Samia" , "Afaf"]
-let admins_num = admins.length;
-let team_count = 1;
+// let admins = ["Ahmed" , "Osama" , "Sayed"]
+// let emp = ["Amgad" , "Amir" , "Amany" , "Omar" , "Othman" ,"Samah" , "Samia" , "Afaf"]
+// let admins_num = admins.length;
+// let team_count = 1;
 
 
-document.write(`<h1> We have ${admins_num} Admins </h1>`)
+// document.write(`<h1> We have ${admins_num} Admins </h1>`)
 
-document.write(`<hr>`)
+// document.write(`<hr>`)
 
-for(let i = 0 ; i <admins.length; i++){
-    let emp_count = 1;
-    document.write(`<div>`)
-    document.write(`<h2>The Admin for Team ${team_count} is ${admins[i]}</h2> `)
-    document.write(`<h3>Team Members:</h3>`)
-    team_count++;
+// for(let i = 0 ; i <admins.length; i++){
+//     let emp_count = 1;
+//     document.write(`<div>`)
+//     document.write(`<h2>The Admin for Team ${team_count} is ${admins[i]}</h2> `)
+//     document.write(`<h3>Team Members:</h3>`)
+//     team_count++;
 
  
-    for(let j = 0 ; j < emp.length; j++){
-        if(admins[i].charAt(0) === emp[j].charAt(0)){
-            document.write(`<p> ${emp_count}- ${emp[j]} <p> `);
-            emp_count++;
-        }
+//     for(let j = 0 ; j < emp.length; j++){
+//         if(admins[i].charAt(0) === emp[j].charAt(0)){
+//             document.write(`<p> ${emp_count}- ${emp[j]} <p> `);
+//             emp_count++;
+//         }
+//     }
+//     document.write(`</div>`)
+
+//     document.write(`<hr>`)
+
+
+// }
+
+// 57- Function Intro And Basic Usage
+// function sayHello(username){
+//     console.log(`Hello ${username}`)
+// }
+
+// sayHello("Mohamed");
+
+
+// // 58 - Function Advanced Examples
+   
+// function calc(...numbers){
+//     let result = 0;
+//     for(let i = 0; i < numbers.length; i++){
+//         result += numbers[i];
+//     }
+//     return `Sum is: ${result}`;
+// }
+
+// console.log(calc(1,2,3,4,5,5))
+
+
+// 62 - Function Ultimate Practice
+
+
+// function portfolio(us = "un",ag = "un",rt = "un",show = "Yes",...skills){
+//     document.write(`<div>`);
+//     document.write(`<h2> Welcome to ${us} portfolio </h2>`);
+//     document.write(`<h3> My age is: ${ag} </h3>`);
+//     document.write(`<h3> My rate per hour is: ${rt}$ </h3>`);
+//     if (show === "Yes") {
+//         if (skills.length > 0) {
+//           document.write(`<p>Skills: ${skills.join(" || ")}</p>`);
+//         } else {
+//           document.write(`<p>Skills: No Skills</p>`);
+//         }
+//        }  
+//     else {
+//             document.write(`<p>Skills Is Hidden</p>`);
+//           }
+    
+
+//     document.write(`</div>`);
+// }
+
+// console.log(portfolio("Mohamed" , "23" , "15" ,"Yes", "HTML"));
+
+
+// 63 - Random Arguments Function Challenge
+
+function show_details(...data){
+    let a = 0;
+    let b = 0;
+    let c = 0;
+
+    for(let i = 0; i < 3; i++){
+        typeof data[i] === "string" ? (a = data[i]) :
+        typeof data[i] === "number" ? (b = data[i]) :
+        data[i] === false ? c = (" not available for hire") : c= ( "available for hire");
     }
-    document.write(`</div>`)
-
-    document.write(`<hr>`)
-
-
+    return console.log(`Hi ${a} Your age is ${b} and you are ${c}`);
 }
 
+
+console.log(show_details("ali" , 38 , false));
+console.log(show_details("ali" , true , 38));
