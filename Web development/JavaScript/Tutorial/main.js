@@ -594,19 +594,85 @@ Hashem")
 
 // 63 - Random Arguments Function Challenge
 
-function show_details(...data){
-    let a = 0;
-    let b = 0;
-    let c = 0;
+// function show_details(...data){
+//     let a = 0;
+//     let b = 0;
+//     let c = 0;
 
-    for(let i = 0; i < 3; i++){
-        typeof data[i] === "string" ? (a = data[i]) :
-        typeof data[i] === "number" ? (b = data[i]) :
-        data[i] === false ? c = (" not available for hire") : c= ( "available for hire");
-    }
-    return console.log(`Hi ${a} Your age is ${b} and you are ${c}`);
-}
+//     for(let i = 0; i < 3; i++){
+//         typeof data[i] === "string" ? (a = data[i]) :
+//         typeof data[i] === "number" ? (b = data[i]) :
+//         data[i] === false ? c = (" not available for hire") : c= ( "available for hire");
+//     }
+//     return console.log(`Hi ${a} Your age is ${b} and you are ${c}`);
+// }
 
 
-console.log(show_details("ali" , 38 , false));
-console.log(show_details("ali" , true , 38));
+// console.log(show_details("ali" , 38 , false));
+// console.log(show_details("ali" , true , 38));
+
+
+// 64 - Anonymous Function And Practice
+
+
+// let calculator = function(num1,num2){
+// return num1 * num2;
+// }
+
+// console.log(calculator(5,10));
+ 
+
+// 65 - Return Nested Function
+
+    // function greetings(fname,lname){
+    //     let message = "Hello";
+        
+    //     function concat(){
+    //         message = `${message} ${fname} ${lname}`
+    //         return message;
+    //     }
+    //     return concat();
+    
+    
+    // }
+
+    // console.log(greetings("Mohamed" , "Emad"))
+
+    
+
+// 67 - Scope - Global And Local
+
+
+// function show(){
+//     let a = 1;
+//     let b = 2;
+
+//     console.log(`Local: ${a}`)
+//     console.log(`Local: ${b}`)
+// }
+
+// // let a = 1;
+// // let b = 2;
+
+// show();
+// console.log(`Global: ${a}`)
+// console.log(`Global: ${b}`)
+
+// let a;
+// console.log(a);
+
+// 70 - Arrow Function Challenge
+
+
+// let names =  (...people) => ` [${people.join('], [')}] => Done  `;
+
+
+
+//   console.log(names("Osama", "Mohamed", "Ali", "Ibrahim"));
+
+
+// let myNumbers = [20, 50, 10, 60];
+
+// let calc = (one, two, ...nums) => one + two + nums[0];
+
+// console.log(calc(10, myNumbers[0], myNumbers[1])); 
