@@ -676,3 +676,80 @@ Hashem")
 // let calc = (one, two, ...nums) => one + two + nums[0];
 
 // console.log(calc(10, myNumbers[0], myNumbers[1])); 
+
+
+
+// let invertedNumbers = [1,-10,-20,15,100,-30]
+
+// let reverse = invertedNumbers
+
+// .map(function(ele)
+// {
+//     return -ele ;
+// })
+
+
+// let ignoreNumbers = "Elz123er4o";
+
+// let ign = ignoreNumbers
+//   .split("")
+//   .map(function (ele) {
+//     return isNaN(parseInt(ele)) ? ele : "";
+//   })
+//   .join("");
+
+// console.log(ign);
+
+
+// 73 - Higher Order Functions - Filter
+
+// let friends = ["Ahmed", "Sameh", "Sayed", "Asmaa", "Amgad", "Israa"];
+
+// let check = friends.filter(function(ele){
+//     return ele[0] === 'A';
+// })
+// console.log(check)
+
+
+// let numbers = [11, 20, 2, 5, 17, 10];
+
+// let onlyEven = numbers.filter(function(ele){
+//     return ele % 2 === 0 ? true : false;
+// })
+// console.log(onlyEven)
+
+// 74 - Higher Order Functions - Filter Practice
+
+// let sentence = "I Love Foood Code Too Playing Much";
+
+// let filteredWord = sentence.split(" ")
+// .filter(function(ele){
+//     return ele.length <= 4;
+// })
+// .join(" ");
+// console.log(filteredWord);
+
+
+// let ignoreNumbers = "Elz123er4o";
+
+// let onlyString = ignoreNumbers.split("").
+// filter(function(el){
+//     return isNaN(el)
+// })
+// .join("")
+// console.log(onlyString);
+
+// let mix = "A13BS2ZX";
+// let mixedContent = mix.split("")
+// . filter(function(el){
+//     return !isNaN(el);
+// }
+// )
+// .map(function(el){
+//     return el * el;
+// })
+// .join(" ")
+// ;
+// console.log(mixedContent)
+
+//   76 - Higher Order Functions - Reduce Practice
