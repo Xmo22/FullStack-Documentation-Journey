@@ -469,6 +469,7 @@ margin-right: 10px;
 /* End Design */
 
 /* Start Portfolio */
+
 .portfolio{
   padding-top: var(--main-padding);
   padding-bottom: var(--main-padding);
@@ -477,10 +478,12 @@ margin-right: 10px;
 .portfolio .shuffle{
   display: flex;
   justify-content: center;
+
 }
 
 .portfolio .shuffle li{
   padding: 10px;
+  margin-bottom: 60px;
 }
 .portfolio .shuffle li.active{
   background-color: var(--main-color);
@@ -525,9 +528,10 @@ bottom: 0;
 
 .portfolio .images-container .box img{
 max-width: 100%;
-margin-top: 60px;
 
+height: 250px;
 transition: 0.3s;
+object-fit: cover;
 }
 .portfolio .images-container .box:hover img{
   transform: rotate(3deg) scale(1.1);
@@ -554,12 +558,108 @@ transition: 0.3s;
 
 }
 
-
-
-
-
-
-
-
-
 /* End Portfolio */
+
+/* Start Video */
+.video{
+  position: relative;
+
+
+}
+
+.video::before{
+
+  content: '';
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(0 0 0 / 50%);
+  overflow: hidden;
+
+}
+
+.video video{
+  width: 100%;
+   
+}
+
+.video .text{
+  background-color: var(--transparent-color);
+  color: white;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 50px;
+  width: 100%;
+  text-align: center;
+
+}
+
+@media(max-width:767px){
+  .video .text{
+    height: 60%;
+
+  }
+}
+
+.video .text h2{
+   margin: 0 0 30px;
+   font-weight: normal;
+}
+
+.video .text p{
+  margin-bottom: 20px;
+}
+
+.video button{
+  background-color: black;
+  color: white;
+  text-transform: uppercase;
+  border: none;
+  padding: 10px 20px;
+}
+
+
+/* End Video */
+
+/* Start About us */
+.about-us{
+  padding-top: var(--main-padding);
+  text-align: center;
+  overflow: hidden;
+
+
+
+}
+
+
+.about-us img {
+  position: relative;
+  bottom: -110px;
+  margin-top: -110px;
+  max-width: 100%;
+  right: 45px;
+
+
+}
+
+@media(max-width:767px){
+  .about-us img {
+    position: relative;
+    bottom: -65px;
+    margin-top: -65px;
+    right: 20px;
+  }
+}
+
+
+
+
+/* End about us */
+
+
+
+
+
+
