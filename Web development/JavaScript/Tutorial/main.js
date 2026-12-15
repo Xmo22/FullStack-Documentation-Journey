@@ -792,3 +792,11 @@ Hashem")
 // .join(" ");
 
 // console.log(solution); // Elzero Web School
+
+"use strict";
+
+function showThis() {
+  console.log(this);
+}
+
+showThis(); // undefined
