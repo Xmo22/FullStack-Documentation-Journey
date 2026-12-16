@@ -793,10 +793,76 @@ Hashem")
 
 // console.log(solution); // Elzero Web School
 
-"use strict";
+// "use strict";
 
-function showThis() {
-  console.log(this);
-}
+// function showThis() {
+//   console.log(this);
+// }
 
-showThis(); // undefined
+// showThis(); // undefined
+
+
+// let myElement = document.createElement("div");
+// let myAttr = document.createAttribute("data-custom");
+// let myText = document.createTextNode("Product One");
+// let myComment = document.createComment("This Is Div");
+
+// myElement.className = "product";
+// myElement.setAttributeNode(myAttr);
+// myElement.setAttribute("data-test", "Testing");
+
+// // Append Comment To Element
+// myElement.appendChild(myComment);
+
+// // Append Text To Element
+// myElement.appendChild(myText);
+
+// // Append Element To Body
+// document.body.appendChild(myElement);
+
+// let element = document.createElement("div");
+// element.className = "product";
+// let myTexth = document.createTextNode("Heading")
+// let myText = document.createTextNode("This is text")
+
+// let heading = document.createElement("h2")
+// heading.appendChild(myTexth)
+// element.appendChild(heading)
+
+
+
+// let para = document.createElement("p");
+// para.appendChild(myText)
+// element.appendChild(para)
+
+
+
+// for(let i = 0; i <= 100 ; i++){
+//   document.body.appendChild(element.cloneNode(true));
+//   }
+
+// let userName = document.querySelector("[name = 'Username']")
+// let userAge = document.querySelector("[name = 'Age']")
+
+
+// document.forms[0].onsubmit = function(event){
+//   let userValid = false;
+//   let AgeValid = false;
+//   if(userName === "" || userName.value.length <= 10){
+//     userValid = true;
+//   }
+
+//   if (userAge.value !== "") {
+//     AgeValid = true;
+//   }
+
+//   if (!userValid || !ageValid) {
+//     event.preventDefault();
+
+//   }   
+// }
+
+//  document.links[0].onclick = function(event){
+//   event.preventDefault();
+//  }
+
