@@ -22,5 +22,5 @@ The page is dynamically generated in JavaScript and divided into three main sect
 - **`createTextNode()` vs `textContent`:** `createTextNode()` creates a standalone text node (`Node`), whereas `textContent` sets/replaces the text content of an existing element directly.
 - **Flexbox vs. CSS Grid for Cards:** CSS Grid is well-suited for regular multi-row, multi-column card grids (`repeat(3, 1fr)`), while Flexbox works naturally for single-row alignment like the navigation bar.
 - **`cssText` Syntax:** Requires an assignment operator (`=`) when setting styles via template literals (`element.style.cssText = \`...\``).
-- **Eliminating Bottom Empty Space:** Setting `min-height: 100vh`, `display: flex`, and `flex-direction: column` on `document.body` with `flex: 1` on the main content container helps fill remaining vertical space and keep the footer anchored cleanly.
+
 
