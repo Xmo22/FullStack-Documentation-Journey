@@ -1,5 +1,6 @@
 :root{
     --dark: #19283f;
+    --green: #33d1cc;
 }
 body{
     font-family: "Roboto", sans-serif; 
@@ -7,4 +8,30 @@ body{
 
 .navbar{
 background-color: var(--dark);
+}
+
+.navbar .navbar-nav .nav-link{
+    color: white;
+}
+
+.navbar .navbar-nav .nav-link.active,
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link:focus
+{
+color: var(--green);    
+}
+
+.navbar .search {
+
+    border-left: 1px solid var(--green);
+}
+
+.navbar .search svg{
+    color: var(--green);
+}
+
+.navbar .navbar-toggler {
+    color:white;
+    border-color: white;
+    font-size: 25px;
 }
