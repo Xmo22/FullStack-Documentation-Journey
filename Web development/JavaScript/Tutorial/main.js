@@ -866,3 +866,51 @@ Hashem")
 //   event.preventDefault();
 //  }
 
+// 104 - setTimeout and clearTimeout
+
+// let counter = setTimeout(sayHello,5000,"Mohamed" , "23")
+
+// function sayHello(name,age){
+//   console.log(`Hello my name is ${name} I am ${age} years old`)
+// }
+
+// let btn = document.querySelector("button")
+
+// btn.onclick = function(){
+//   clearTimeout(counter);
+// }
+
+// 105 - setInterval and clearInterval
+
+// let div = document.querySelector("div");
+
+// function countdown(){
+//   div.innerHTML -= 1
+//   if(div.innerHTML === "0")
+//   {
+//     clearInterval(counter)
+//   }
+//   }
+// let counter = setInterval(countdown,1000) 
+
+//106 - Window Location Object
+
+
+let btn = document.querySelector("button")
+
+window.onscroll = function(){
+  if(window.scrollY > 600){
+    btn.style = "display: block;" 
+  }
+  else{
+    btn.style = "display: none;"
+  }
+}
+
+btn.onclick = function(){
+  window.scrollTo({
+    left: 0,
+    top:0,
+    behavior:"smooth"
+  })
+}
