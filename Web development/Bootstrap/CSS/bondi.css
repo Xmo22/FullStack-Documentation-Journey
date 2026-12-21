@@ -1,11 +1,22 @@
 :root{
     --dark: #19283f;
     --green: #33d1cc;
+    --red: #ff3150;
+    --yellow: #ffc400;
+    --section-color: #eff7fa;
 }
 body{
     font-family: "Roboto", sans-serif; 
 }
+.main-btn{
+    background-color: var(--red);
+    color: var(--yellow);
 
+}
+.main-btn:hover{
+    color: var(--dark)
+}
+/* Start Navbar */
 .navbar{
 background-color: var(--dark);
 }
@@ -35,3 +46,181 @@ color: var(--green);
     border-color: white;
     font-size: 25px;
 }
+/* End Navbar */
+
+
+
+/* Start Landing */
+.landing{
+    background-color: var(--dark);
+    min-height: calc(100vh - 70px);
+}
+/* End Landing */
+
+/* Start Features */
+
+.main-title::after{
+    position: absolute;
+    content: "";
+    height: 2px;
+    width: 120px;
+    background-color: var(--green);
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+
+.features .icon-holder {
+    height: 200px;
+}
+
+.features .icon-holder svg{
+    left: 50%;
+    transform: translateX(-50%);
+     
+}
+
+.features .icon-holder .number{
+    font-size: 12rem;
+    color: var(--section-color);
+
+}
+
+.features .icon-holder .icon{
+    color: var(--green);
+}
+
+.features .feat h4{
+    color: var(--yellow );
+}
+/* End Features */
+
+/* Start our-work */
+.our-work{
+    background-color: var(--section-color);
+}
+
+.our-work ul .active{
+background-color: var(--red);
+}
+
+.our-work ul li {
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+}
+.our-work ul li:not(.active):hover{
+    color: var(--red);
+}
+
+.our-work .box{
+    padding: 5px;
+    overflow: hidden;
+    position: relative;
+}
+
+.our-work .box::before{
+    content: attr(data-work);
+    position: absolute;
+    background-color: rgb(51 209 204 / 76%);
+    width: calc(100% - 10px);
+    height: calc(100% - 10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;
+    font-size: 1.5rem;
+    transform: translateX(calc(-100% - 5px));
+}
+
+.our-work .box:hover::before{
+    transform: translateX(0);
+}
+
+/* End our-work */
+
+/* Start Stuff */
+.stuff .describtion{
+    max-width: 500px; 
+}
+/* End Stuff */
+
+/* Start Team */
+.team{
+    background-color: var(--section-color);
+}
+
+.team .box h4{
+    background-color: var(--green);
+}
+
+.team h2{
+    color: var(--yellow);
+}
+
+/* End Team */
+
+/* Start project */
+.project{
+    background-color: var(--dark);
+}
+/* End project */
+
+
+/* Subscribe Start */
+.subscribe {
+    background-color: var(--yellow);
+}
+.sub-text {
+    color: var(--dark);
+}
+.sub-input input{
+    outline: none;
+    border: none;
+}
+.sub-input input::placeholder {
+    color: white;
+}
+.sub-btn {
+    color: var(--yellow);
+    background-color: var(--dark);
+    width: fit-content;
+    transition: 0.3s;
+}
+.sub-btn:hover {
+    color: white;
+    background-color: var(--red);
+}
+/* Subscribe End */
+
+/* Footer Start */
+.footer {
+    background-color: var(--dark);
+}
+.footer p {
+    margin-bottom: 10px;
+}
+.footer .copy .green {
+    color: var(--green);
+}
+.footer .copy .yellow {
+    color: var(--yellow);
+}
+.footer .contact ul svg {
+    width: 20px;
+    height: 20px;
+}
+.footer .facebook {
+    background-color: #1877f2;
+}
+.footer .twitter {
+    background-color: #1da1f2;
+}
+.footer .linkedin {
+    background-color: #0077b5;
+}
+.footer .youtube {
+    background-color: #ff0000;
+}
+/* Footer End */
