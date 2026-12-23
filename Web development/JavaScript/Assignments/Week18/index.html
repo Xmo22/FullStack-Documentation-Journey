@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <title>Workshop registration</title>
+    <!-- <style>
+        body {
+            margin: 0;
+            padding: 5vw;
+            background: #f2f5f9;
+            font-family: "Open Sans", sans-serif;
+            color: #1e293b;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        main {
+            max-width: 800px;
+            margin: auto;
+            padding: clamp(16px, 4vw, 40px);
+            background: white;
+            border-radius: 16px;
+        }
+
+        h1 {
+            margin-top: 0;
+            font-size: 1.5em;
+        }
+
+        .settings {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+            gap: 16px;
+        }
+
+        select {
+            display: block;
+            width: 100%;
+            margin-top: 6px;
+            padding: 8px;
+            border: 1px solid #94a3b8;
+            border-radius: 6px;
+            background: white;
+            font: inherit;
+            color: inherit;
+        }
+
+        article {
+            margin-top: 2em;
+            border-top: 1px solid #dbe2ea;
+        }
+    </style> -->
+    <style>
+        body {
+            margin: 0;
+            padding: 6vh 16px;
+            background: #eef4f6;
+            color: #183247;
+            font: 16px/1.5 "Open Sans", sans-serif;
+        }
+
+        main {
+            max-width: 440px;
+            margin: auto;
+            padding: clamp(20px, 5vw, 40px);
+            background: white;
+            border-top: 5px solid #08786f;
+            border-radius: 16px;
+            box-shadow: 0 12px 32px #18324712;
+        }
+
+        h1 {
+            margin: 0 0 24px;
+            font-size: 1.6rem;
+        }
+
+        label {
+            display: block;
+            margin: 18px 0 6px;
+            font-weight: 600;
+        }
+
+        input, select {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 12px;
+            font: inherit;
+            color: inherit;
+            background: white;
+            border: 1px solid #8297a5;
+            border-radius: 8px;
+        }
+
+        input:focus, select:focus {
+            outline: 3px solid #08786f;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Task 1 -->
+    <!-- <main>
+        <h1>Reading preferences</h1>
+        <div class="settings">
+            <div class="fontDiv">
+                <label for="font">Font family</label>
+                <select id="font">
+                    <option value="Open Sans">Open</option>
+                    <option value="Cairo">Cairo</option>
+                    <option value="Roboto">Roboto</option>
+                </select>
+            </div>
+            <div class="colorDiv">
+                <label for="color">Text color</label>
+                <select id="color">
+                    <option value="#1e293b">Slate</option>
+                    <option value="#1d4ed8">Blue</option>
+                    <option value="#047857">Green</option>
+                    <option value="#b91c1c">Red</option>
+                    <option value="#7e22ce">Purple</option>
+                    <option value="#9a3412">Orange</option>
+                </select>
+            </div>
+            <div class="sizeDiv">
+                <label for="size">Font size</label>
+                <select id="size">
+                    <option value="16px">16px</option>
+                    <option value="17px">17px</option>
+                    <option value="18px">18px</option>
+                    <option value="19px">19px</option>
+                    <option value="20px">20px</option>
+                    <option value="21px">21px</option>
+                    <option value="22px">22px</option>
+                    <option value="23px">23px</option>
+                    <option value="24px">24px</option>
+                    <option value="25px">25px</option>
+                    <option value="26px">26px</option>
+                    <option value="27px">27px</option>
+                    <option value="28px">28px</option>
+                    <option value="29px">29px</option>
+                    <option value="30px">30px</option>
+                </select>
+            </div>
+        </div>
+        <article>
+            <h2>A walk by the sea</h2>
+            <p>Just before sunrise, the fishing boats leave the harbor. From the shore, you can still hear the quiet hum of their engines.</p>
+        </article>
+    </main> -->
+
+    <!-- Task 2 -->
+    <main>
+        <h1>Workshop registration</h1>
+        <form autocomplete="off">
+            <label for="fullName">Full name</label>
+            <input type="text" id="fullName" name="fullName">
+
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email">
+
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone">
+
+            <label for="workshop">Workshop</label>
+            <select id="workshop" name="workshop">
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="javascript">JavaScript</option>
+                <option value="typescript">TypeScript</option>
+                <option value="angular">Angular</option>
+            </select>
+        </form>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
