@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Tasks</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        padding: clamp(24px, 9vh, 100px) 14px;
+        background: radial-gradient(ellipse at top, #d8e9ff, transparent 65%), #f4f6fb;
+        font: 16px/1.5 system-ui, sans-serif;
+        color: #182946;
+      }
+      .container {
+        max-width: 620px;
+        margin: auto;
+        padding: clamp(18px, 5vw, 36px);
+        background: white;
+        border-radius: 24px;
+        box-shadow: 0 16px 50px #1c386516;
+      }
+      h1 { margin: 0; font-size: 2rem; letter-spacing: -0.04em; }
+      p { margin: 4px 0 24px; color: #53627a; }
+      .form, .task-row { display: flex; gap: 10px; }
+      input, button {
+        font: inherit;
+        min-height: 46px;
+        border-radius: 10px;
+        border: 0;
+      }
+      button { cursor: pointer; font-weight: 600; padding: 8px 14px; }
+      :focus-visible { outline: 3px solid #2264d8; outline-offset: 2px; }
+      .input { flex: 1; min-width: 0; padding: 12px; border: 1px solid #8999b1; }
+      .add { background: #264fc0; color: white; padding-inline: 20px; }
+      .add:hover { background: #193b9c; }
+      .tasks { margin-top: 24px; }
+      .tasks:empty::before {
+        content: "No tasks yet. Add your first one above.";
+        display: block;
+        padding: 36px 12px;
+        text-align: center;
+        background: #f5f8fd;
+        color: #53627a;
+        border-radius: 12px;
+      }
+      .tasks:empty + .delete-all { display: none; }
+      .task-row {
+        align-items: center;
+        border-top: 1px solid #e2e8f1;
+        padding: 8px 0;
+      }
+      .task {
+        flex: 1;
+        min-width: 0;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-align: left;
+        overflow-wrap: anywhere;
+        background: transparent;
+        color: inherit;
+        font-weight: 500;
+        padding: 10px 6px;
+      }
+      .task:hover { background: #f3f6fc; }
+      .task::before {
+        content: "";
+        flex: 0 0 20px;
+        height: 20px;
+        border: 2px solid #8292ad;
+        border-radius: 50%;
+        text-align: center;
+        line-height: 20px;
+      }
+      .task.done { color: #53627a; text-decoration: line-through; }
+      .task.done::before { content: "✓"; background: #08775d; border-color: #08775d; color: white; }
+      .del, .delete-all { background: transparent; color: #af2339; font-size: 0.9rem; }
+      .delete-all { display: block; margin: 18px 0 0 auto; border: 1px solid #efb6bf; }
+      .del:hover, .delete-all:hover { background: #fff0f2; }
+      @media (max-width: 440px) {
+        .form { flex-direction: column; }
+        .del { padding-inline: 8px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <h1>My Tasks</h1>
+      <p>Select a task to mark it complete or undo it.</p>
+      <form class="form">
+        <input type="text" class="input" aria-label="New task" placeholder="What needs doing?" dir="auto" required />
+        <button type="submit" class="add">Add Task</button>
+      </form>
+      <div class="tasks"></div>
+      <button type="button" class="delete-all">Delete All</button>
+    </main>
+    <script src="main.js"></script>
+  </body>
+</html>
