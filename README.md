@@ -1,8 +1,10 @@
-#  FullStack Journey
+# Full Stack Documentation Journey
 
-Welcome! This repository documents my personal learning log toward becoming a Full-Stack .NET & Angular Developer.
+This repository collects course examples, assignments, and projects from my study of web development with [Elzero Web School](https://elzero.org/).
 
-##  Current Status
+## Explore the repository
 
-- **Completed:** HTML5 Fundamentals , CSS3 (Styling, Layouts & Responsive Design) , Applying HTML + CSS Projects
-- **Now Learning:** JavaScript
+- [HTML](Web%20development/HTML%20tutorial/) and [CSS](Web%20development/CSS%20tutorial/) cover markup, styling, and layout exercises.
+- [Front-end projects](Web%20development/FrontEnd%20Projects/) apply HTML and CSS in the Leon and Kasper templates.
+- [Bondi](Web%20development/Bootstrap/) is a guided Bootstrap 5 project for a responsive agency website.
+- [JavaScript](Web%20development/JavaScript/) includes weekly assignments, a dynamically generated product grid, and two task lists that use browser storage.

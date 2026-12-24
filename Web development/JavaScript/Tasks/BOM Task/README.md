@@ -1,6 +1,6 @@
 # JavaScript BOM Task — To-Do List
 
-A vanilla JavaScript exercise from Elzero Web School, Add tasks, delete individual entries, and reload the page to see how `localStorage` preserves the list.
+A vanilla JavaScript exercise from Elzero Web School. Add tasks, delete individual entries, and reload the page to see how `localStorage` preserves the list.
 
 ## Run locally
 

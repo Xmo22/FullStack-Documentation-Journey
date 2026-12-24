@@ -1,6 +1,6 @@
 # Leon Template (Template 1)
 
-My first project applying the HTML & CSS concepts I learned from.
+Leon is my first project applying HTML and CSS to a complete page layout.
 
 ## Structure
 - `index.html` — Page layout and markup.

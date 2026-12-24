@@ -1,7 +1,9 @@
 # JavaScript
 
-JavaScript learning notes, exercises, and problem-solving from **Elzero Web School** (`elzero.org`).
+Examples and exercises based on the [Elzero Web School](https://elzero.org/) JavaScript course.
 
-## Contents
-- `Tutorial/` — Practicing core JavaScript concepts learned during lessons.
-- `Assignments/` — Problem-solving and weekly assignments based on concepts from `elzero.org`.
+- [Tutorial](Tutorial/) contains lesson examples and experiments.
+- [Assignments](Assignments/) contains weekly exercises through Week 19. Recent topics include [DOM manipulation](Assignments/Week16/), [browser timers](Assignments/Week17/), [local and session storage](Assignments/Week18/), and [array and object destructuring](Assignments/Week19/).
+- [Tasks](Tasks/) contains a product grid and two to-do lists.
+
+Some exercises share a file and are commented out to keep examples separate. To run one, enable its JavaScript and matching HTML in a local copy, then open the page and check the browser console.

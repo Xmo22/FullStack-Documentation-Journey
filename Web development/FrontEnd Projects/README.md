@@ -1,7 +1,8 @@
-# FrontEnd Projects
+# Front-end projects
 
-Front-end practice projects built with HTML, CSS, JavaScript, and Angular.
+These two HTML and CSS projects explore page structure, typography, and layout.
 
+- [Leon](Template1/)
+- [Kasper](Template2/)
 
-## Structure
-Each project lives in its own folder with its own `README.md` covering details and setup.
+Open either project's `index.html` in a browser to view the page.
