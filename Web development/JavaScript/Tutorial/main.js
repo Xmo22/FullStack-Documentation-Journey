@@ -918,3 +918,12 @@ Hashem")
 // wMapUser = null;
 // console.log(myWeakMap);
 
+
+//  Map And Set + What You Learn => Challenge
+
+
+
+let n1 = [10, 30, 10, 20];
+let n2 = [30, 20, 10];
+
+console.log(new Set([...n1,...n2]).size * [...n1,...n2].length * Math.min(...n1) ); // 210
