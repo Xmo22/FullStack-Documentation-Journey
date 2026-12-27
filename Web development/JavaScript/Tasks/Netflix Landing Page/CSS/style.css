@@ -1,0 +1,54 @@
+:root {
+  --primary-color: #e50914;
+  --primary-hover: #c11119;
+  --main-bg: #000000;
+  --secondary-bg: #141414;
+  --main-text: #ffffff;
+  --secondary-text: #999999;
+  --border-color: #3d3d3d;
+  --divider-color: #222222;
+}
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+header {
+  background-image:
+    linear-gradient(#00000070, #00000070), url(../Img/netflix-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.navbar .logo {
+  color: var(--primary-color);
+  font-size: 45px;
+  font-weight: bolder;
+  text-decoration: none;
+}
+
+@media (max-width: 767px) {
+  .navbar .logo {
+    font-size: 35px;
+  }
+}
+.navbar .logo:hover {
+  color: var(--primary-hover);
+  cursor: pointer;
+}
+
+.navbar button {
+  background-color: var(--primary-color);
+}
+
+.navbar .dropdown a {
+  color: var(--main-text);
+}
+
+.navbar .dropdown-menu {
+  background-color: transparent;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: var(--secondary-text);
+}
