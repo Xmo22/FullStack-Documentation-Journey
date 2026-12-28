@@ -1,64 +1,178 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Netflix</title>
-
-    <link rel="stylesheet" href="CSS/all.min.css" />
-    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Netflix Demo</title>
+    <link rel="icon" href="Img/icon.png" />
+    <link rel="preload" as="image" href="Img/qa-hero.jpg" />
     <link rel="stylesheet" href="CSS/style.css" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
+    <script src="JS/main.js" defer></script>
   </head>
   <body>
-    <!-- Start Header -->
-
-    <header>
-      <nav class="navbar navbar-dark">
-        <div class="container">
-          <div class="flex-grow-1">
-            <a href="#" class="logo">NETFLIX</a>
-          </div>
-          <div>
-            <ul class="list-unstyled mb-0">
-              <li class="nav-item dropdown">
-                <a
-                  class="nav-link dropdown-toggle"
-                  href="#"
-                  id="navbarDropdownMenuLink"
-                  role="button"
-                  data-bs-toggle="dropdown"
-                  aria-expanded="false"
-                >
-                  English
-                </a>
-                <ul
-                  class="dropdown-menu"
-                  aria-labelledby="navbarDropdownMenuLink"
-                >
-                  <li><a class="dropdown-item" href="#">Arabic</a></li>
-                  <li><a class="dropdown-item" href="#">French</a></li>
-                  <li><a class="dropdown-item" href="#">German</a></li>
-                </ul>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <button type="button" class="btn btn-danger">Sign In</button>
-          </div>
+    <div class="showcase">
+      <header class="container">
+        <img class="logo" src="Img/logo%20(2).png" alt="Netflix" width="148" height="40" />
+        <div class="actions">
+          <label class="language">
+            <span class="sr-only" data-ar="اختر اللغة">Select language</span>
+            <select>
+              <option value="en" lang="en">English</option>
+              <option value="ar" lang="ar">العربية</option>
+            </select>
+          </label>
+          <a class="btn sign-in" href="https://www.netflix.com/qa-en/login" data-ar="تسجيل الدخول">Sign In</a>
         </div>
-      </nav>
-    </header>
+      </header>
 
-    <!-- End Header -->
+      <div class="hero">
+        <div class="hero-content">
+          <h1 data-ar="أفلام ومسلسلات وبرامج بلا حدود وأكثر">Unlimited movies, TV shows, and more</h1>
+          <p class="price" data-ar="تبدأ الأسعار من 8.99 دولار أمريكي. يمكنك الإلغاء في أي وقت.">Starts at USD 8.99. Cancel anytime.</p>
+          <form class="membership" aria-labelledby="intro" novalidate>
+            <p id="intro" data-ar="هل أنت جاهز للمشاهدة؟ أدخل بريدك الإلكتروني لبدء عضويتك أو استئنافها.">Ready to watch? Enter your email to start or restart your membership.</p>
+            <div class="form-row">
+              <div class="field">
+                <input id="email" type="email" dir="ltr" placeholder=" " autocomplete="off" required maxlength="254" aria-describedby="email-note" />
+                <label for="email" data-ar="البريد الإلكتروني">Email address</label>
+                <small id="email-note" role="status"></small>
+              </div>
+              <button class="btn cta" type="submit" data-ar="ابدأ">Get Started</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="curve" aria-hidden="true"></div>
+    </div>
 
-    <script src="JS/bootstrap.bundle.min.js"></script>
-    <script src="JS/main.js"></script>
+    <main class="container">
+      <section aria-labelledby="trending">
+        <h2 id="trending" data-ar="الأكثر شهرة الآن">Trending Now</h2>
+        <div class="carousel">
+          <button class="prev" type="button" aria-controls="titles" hidden>
+            <span class="sr-only" data-ar="العناوين السابقة">Previous titles</span>
+          </button>
+          <ol id="titles" aria-labelledby="trending"></ol>
+          <button class="next" type="button" aria-controls="titles" hidden>
+            <span class="sr-only" data-ar="العناوين التالية">Next titles</span>
+          </button>
+        </div>
+      </section>
+
+      <section aria-labelledby="reasons">
+        <h2 id="reasons" data-ar="مزايا إضافية للاشتراك">More Reasons to Join</h2>
+        <div class="cards">
+          <article>
+            <h3 data-ar="استمتع بالمشاهدة على التلفزيون">Enjoy on your TV</h3>
+            <p data-ar="استخدم تلفزيونك الذكي أو جهاز الألعاب أو جهاز بث مثل Chromecast وApple TV.">Stream on smart TVs, game consoles, Chromecast, Apple TV and other devices.</p>
+            <img src="Img/tv.svg" alt="" />
+          </article>
+          <article>
+            <h3 data-ar="نزّل برامجك للمشاهدة دون اتصال">Download your shows to watch offline</h3>
+            <p data-ar="احفظ أفلامك وحلقاتك المفضلة لتشاهدها حتى دون إنترنت.">Keep your favorite episodes and films handy, even without Wi-Fi.</p>
+            <img src="Img/download.svg" alt="" />
+          </article>
+          <article>
+            <h3 data-ar="شاهد أينما كنت">Watch everywhere</h3>
+            <p data-ar="شاهد على هاتفك أو جهازك اللوحي أو الكمبيوتر أو التلفزيون.">Switch between your phone, tablet, computer and TV as you watch.</p>
+            <img src="Img/telescope.svg" alt="" />
+          </article>
+          <article>
+            <h3 data-ar="أنشئ ملفات شخصية للأطفال">Create profiles for kids</h3>
+            <p data-ar="امنح أطفالك مساحة خاصة لاكتشاف مغامرات وشخصيات تناسب أعمارهم ضمن اشتراكك.">Give children a space of their own with familiar characters and stories for their age, included in your plan.</p>
+            <img src="Img/profiles.svg" alt="" />
+          </article>
+        </div>
+      </section>
+
+      <section class="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title" data-ar="الأسئلة الشائعة">Frequently Asked Questions</h2>
+        <details name="faq">
+          <summary data-ar="ما هي Netflix؟">What is Netflix?</summary>
+          <p data-ar="Netflix خدمة اشتراك تتيح لك مشاهدة الأفلام والمسلسلات والوثائقيات عبر الإنترنت على أجهزة متوافقة.">Netflix is a subscription service for watching series, films, documentaries and more on supported devices.</p>
+        </details>
+        <details name="faq">
+          <summary data-ar="كم تكلفة الاشتراك؟">How much does Netflix cost?</summary>
+          <p data-ar="تتراوح الأسعار المعروضة في قطر بين 8.99 و17.99 دولارًا أمريكيًا شهريًا. راجع موقع Netflix للاطلاع على الأسعار الحالية.">In Qatar, the plans shown range from USD 8.99 to USD 17.99 a month. Check Netflix for current pricing.</p>
+        </details>
+        <details name="faq">
+          <summary data-ar="أين يمكنني المشاهدة؟">Where can I watch?</summary>
+          <p data-ar="سجّل الدخول على موقع Netflix أو استخدم التطبيق على تلفزيون أو هاتف أو جهاز لوحي متوافق. يمكنك تنزيل بعض الأعمال للمشاهدة دون اتصال.">Use Netflix in your browser or on a compatible TV, phone or tablet. Selected titles can be downloaded for offline viewing.</p>
+        </details>
+        <details name="faq">
+          <summary data-ar="كيف ألغي الاشتراك؟">How do I cancel?</summary>
+          <p data-ar="يمكنك إلغاء عضويتك من إعدادات الحساب. إذا كنت تدفع من خلال مزود آخر، اتبع تعليمات الإلغاء لديه.">Manage your membership from your account settings. If you pay through another provider, follow its cancellation instructions.</p>
+        </details>
+        <details name="faq">
+          <summary data-ar="ما الذي يمكنني مشاهدته على Netflix؟">What can I watch on Netflix?</summary>
+          <p data-ar="ستجد أفلامًا ومسلسلات ووثائقيات وأنمي وأعمالًا أصلية. يختلف المحتوى حسب البلد ويتغير بمرور الوقت.">Explore feature films, series, anime, documentaries and Netflix originals. The catalog varies by region and changes over time.</p>
+        </details>
+        <details name="faq">
+          <summary data-ar="هل Netflix مناسبة للأطفال؟">Is Netflix good for kids?</summary>
+          <p data-ar="تتوفر ملفات خاصة بالأطفال. يمكن للوالدين تحديد التصنيفات العمرية وحظر أعمال معينة وحماية الملفات برمز سري.">Kids profiles offer a separate viewing space. Parents can set maturity limits, block individual titles and lock profiles with a PIN.</p>
+        </details>
+      </section>
+
+      <form class="membership" aria-labelledby="reminder" novalidate>
+        <p id="reminder" data-ar="هل أنت جاهز للمشاهدة؟ أدخل بريدك الإلكتروني لبدء عضويتك أو استئنافها.">Ready to watch? Enter your email to start or restart your membership.</p>
+        <div class="form-row">
+          <div class="field">
+            <input id="footer-email" type="email" dir="ltr" placeholder=" " autocomplete="off" required maxlength="254" aria-describedby="footer-note" />
+            <label for="footer-email" data-ar="البريد الإلكتروني">Email address</label>
+            <small id="footer-note" role="status"></small>
+          </div>
+          <button class="btn cta" type="submit" data-ar="ابدأ">Get Started</button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="container">
+      <a href="https://help.netflix.com/contactus" data-ar="لديك أسئلة؟ اتصل بنا.">Questions? Contact us.</a>
+      <ul>
+        <li><a href="#faq-title" data-ar="الأسئلة الشائعة">FAQ</a></li>
+        <li><a href="https://help.netflix.com/" data-ar="مركز المساعدة">Help Center</a></li>
+        <li><a href="https://www.netflix.com/youraccount" data-ar="الحساب">Account</a></li>
+        <li><a href="https://media.netflix.com/" data-ar="المركز الإعلامي">Media Center</a></li>
+        <li><a href="https://ir.netflix.net/" data-ar="علاقات المستثمرين">Investor Relations</a></li>
+        <li><a href="https://jobs.netflix.com/" data-ar="الوظائف">Jobs</a></li>
+        <li><a href="https://www.netflix.com/watch" data-ar="طرق المشاهدة">Ways to Watch</a></li>
+        <li><a href="https://help.netflix.com/legal/termsofuse" data-ar="بنود الاستخدام">Terms of Use</a></li>
+        <li><a href="https://help.netflix.com/legal/privacy" data-ar="الخصوصية">Privacy</a></li>
+        <li><button type="button" id="cookies" data-ar="تفضيلات ملفات تعريف الارتباط">Cookie Preferences</button></li>
+        <li><a href="https://help.netflix.com/legal/corpinfo" data-ar="معلومات الشركة">Corporate Information</a></li>
+        <li><a href="https://help.netflix.com/contactus" data-ar="اتصل بنا">Contact Us</a></li>
+        <li><a href="https://fast.com/" data-ar="اختبار السرعة">Speed Test</a></li>
+        <li><a href="https://help.netflix.com/legal/notices" data-ar="إشعارات قانونية">Legal Notices</a></li>
+        <li><a href="https://www.netflix.com/browse/genre/839338" data-ar="حصريًا على Netflix">Only on Netflix</a></li>
+      </ul>
+      <label class="language">
+        <span class="sr-only" data-ar="اختر اللغة">Select language</span>
+        <select>
+          <option value="en" lang="en">English</option>
+          <option value="ar" lang="ar">العربية</option>
+        </select>
+      </label>
+      <p data-ar="Netflix قطر">Netflix Qatar</p>
+      <small data-ar="مشروع تعليمي مستقل. لا تُحفظ عناوين البريد الإلكتروني ولا تُرسل.">Independent frontend demo. Email addresses are never saved or sent.</small>
+    </footer>
+
+    <dialog id="preview" aria-labelledby="preview-title">
+      <form method="dialog"><button class="close"><span class="sr-only" data-ar="إغلاق">Close</span></button></form>
+      <img class="still" alt="" />
+      <div class="dialog-content">
+        <h2 id="preview-title" dir="auto"></h2>
+        <p class="metadata"></p>
+        <p class="description"></p>
+        <a class="btn cta" data-ar="عرض على Netflix">View on Netflix</a>
+      </div>
+    </dialog>
+    <dialog id="notice" aria-labelledby="notice-title">
+      <form method="dialog"><button class="close"><span class="sr-only" data-ar="إغلاق">Close</span></button></form>
+      <div class="dialog-content">
+        <h2 id="notice-title"></h2>
+        <p></p>
+        <a class="btn cta" href="https://www.netflix.com/qa-en/" data-ar="الانتقال إلى Netflix">Continue to Netflix</a>
+      </div>
+    </dialog>
   </body>
 </html>

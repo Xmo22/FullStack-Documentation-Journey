@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <defs>
+    <linearGradient id="tube" x2="0" y2="1"><stop stop-color="#870f59"/><stop offset=".28" stop-color="#ff273b"/><stop offset=".63" stop-color="#ae165e"/><stop offset="1" stop-color="#470d39"/></linearGradient>
+    <radialGradient id="lens" cx=".8" cy=".25" r=".8"><stop stop-color="#fff0dd"/><stop offset=".4" stop-color="#ff83ac"/><stop offset="1" stop-color="#972999"/></radialGradient>
+  </defs>
+  <path fill="#ff4167" d="m17 6 1.5 5 4 1-4 1-1.5 5-1-5-4-1 4-1zM8 23l1 4 3 1-3 1-1 4-1-4-3-1 3-1zM55 53l1 4 4 2-4 1-1 4-2-4-4-1 4-2z"/>
+  <g transform="rotate(-44 36 36)">
+    <rect x="4" y="31" width="16" height="10" rx="3" fill="url(#tube)"/>
+    <path fill="url(#tube)" d="M14 28 36 26v20l-22-2zM32 23l27-3v32l-27-3z"/>
+    <ellipse cx="58" cy="36" rx="9" ry="16" fill="#f25882"/>
+    <ellipse cx="59" cy="36" rx="7" ry="13" fill="url(#lens)" stroke="#ffcbcf" stroke-width="2"/>
+  </g>
+</svg>
