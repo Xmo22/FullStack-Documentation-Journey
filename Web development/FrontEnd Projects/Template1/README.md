@@ -1,6 +1,8 @@
 # Leon Template (Template 1)
 
-Leon is my first project applying HTML and CSS to a complete page layout.
+Leon is a single-page agency template with services, a portfolio, an about section, and an email contact link. [The stylesheet](CSS/leon.css) uses CSS Grid to fit service and portfolio cards into the available width.
+
+The Services link targets an existing section. The Portfolio, About, and Contact menu links have no matching section IDs.
 
 ## Structure
 - `index.html` — Page layout and markup.

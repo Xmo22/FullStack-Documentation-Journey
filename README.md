@@ -7,4 +7,5 @@ This repository collects course examples, assignments, and projects from my stud
 - [HTML](Web%20development/HTML%20tutorial/) and [CSS](Web%20development/CSS%20tutorial/) cover markup, styling, and layout exercises.
 - [Front-end projects](Web%20development/FrontEnd%20Projects/) apply HTML and CSS in the Leon and Kasper templates.
 - [Bondi](Web%20development/Bootstrap/) is a guided Bootstrap 5 project for a responsive agency website.
-- [JavaScript](Web%20development/JavaScript/) includes weekly assignments, a dynamically generated product grid, and two task lists that use browser storage.
+- [JavaScript](Web%20development/JavaScript/) includes weekly exercises through Week 21, covering topics such as DOM events, browser storage, collections, and regular expressions.
+- [JavaScript projects](Web%20development/JavaScript/Tasks/) include a product grid, two task lists, a countdown timer, a bilingual Netflix landing page, and a form validation demo.

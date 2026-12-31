@@ -28,6 +28,6 @@ The titles and prices are a static snapshot. Each title's Netflix ID determines 
 
 ## Demo scope and credits
 
-This independent educational project is unaffiliated with Netflix. The forms validate email format in the browser without storing or transmitting addresses. Sign-in and membership links lead to Netflix. The demo does not create accounts, process payments or stream video.
+This educational demo is unaffiliated with Netflix. The forms validate email format in the browser without storing or transmitting addresses. Sign-in and membership links lead to Netflix. The demo does not create accounts, process payments or stream video.
 
 The design reference, branding and title artwork come from [Netflix Qatar](https://www.netflix.com/qa-en/). Trademarks and artwork belong to their respective owners.
